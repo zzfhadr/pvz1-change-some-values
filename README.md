@@ -20,3 +20,19 @@ PlantsVsZombies_1068x600.exe+309F4 - EB 18                 - jmp PlantsVsZombies
 PlantsVsZombies_1068x600.exe+309F6 - 83 F8 05              - cmp eax,05 { 5 }
 PlantsVsZombies_1068x600.exe+309F9 - 75 05                 - jne PlantsVsZombies_1068x600.exe+30A00
 PlantsVsZombies_1068x600.exe+309FB - 8D 48 2D              - lea ecx,[eax+2D]
+
+其它植物攻击力（网上复制的）
+69F1C8//普通豌豆攻击力
+69F1D4//冰豌豆攻击力
+69F1E0//卷心菜攻击力
+69F1EC//普通西瓜攻击力
+69F1F8//孢子攻击力
+69F204//冰西瓜攻击力
+69F210//火豌豆攻击力
+69F21C//星星攻击力
+69F228//尖刺攻击力
+69F234//篮球攻击力
+69F240//玉米粒攻击力
+69F258//黄油攻击力
+69F264//豌豆(豌豆僵尸)攻击力
+前面减去4即为EXE文件中的位置
